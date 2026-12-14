@@ -17,10 +17,8 @@
 const audio = document.getElementById("music");
 
 audio.play().catch(() => {
-  document.body.innerHTML =
-    "<h2>SULULU LU</h2><p>Your browser requires user interaction.</p>";
+  document.body.addEventListener("click", () => {
+    audio.play();
+  }, { once: true });
 });
 </script>
-
-</body>
-</html>
